@@ -1,0 +1,17 @@
+{%- comment -%}
+  Google AdSense display unit. The adsbygoogle.js loader lives in head.html;
+  this renders only when both the publisher ID and slot are configured.
+{%- endcomment -%}
+{%- if site.adsense_client and site.adsense_slot -%}
+<aside class="post-ad" aria-label="Advertisement">
+  <ins class="adsbygoogle"
+       style="display:block"
+       data-ad-client="{{ site.adsense_client }}"
+       data-ad-slot="{{ site.adsense_slot }}"
+       data-ad-format="auto"
+       data-full-width-responsive="true"></ins>
+  <script>
+    (adsbygoogle = window.adsbygoogle || []).push({});
+  </script>
+</aside>
+{%- endif -%}

@@ -153,6 +153,11 @@
 
 // ─── Article footer ──────────────────────────────────────────────────────────
 
+.post-ad {
+  max-width: $measure;
+  margin: 3rem auto 0;
+}
+
 .post-footer {
   max-width: $measure;
   margin: 3.5rem auto 0;

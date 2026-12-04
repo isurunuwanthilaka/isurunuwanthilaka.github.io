@@ -117,6 +117,8 @@ google_analytics: G-13KD5X904R
 
 # Google AdSense publisher ID (leave blank to drop the script entirely)
 adsense_client: ca-pub-6484569055764987
+# Display ad unit shown after each post's body (leave blank to hide it)
+adsense_slot: "9573574319"
 
 exclude:
   - Gemfile

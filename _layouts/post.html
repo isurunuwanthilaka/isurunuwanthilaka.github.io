@@ -29,6 +29,8 @@ layout: default
       {{ content }}
     </div>
 
+    {%- include ad.html -%}
+
     <footer class="post-footer">
       {%- assign share_url = page.url | absolute_url | uri_escape -%}
       {%- assign share_title = page.title | escape | uri_escape -%}
